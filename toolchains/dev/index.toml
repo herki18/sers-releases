@@ -1,0 +1,9 @@
+manifest_version = 1
+
+[[releases]]
+version = "0.1.0"
+channel = "dev"
+platform = "x86_64-linux"
+archive_url = "https://github.com/herki18/sers-releases/releases/download/dev-0.1.0/sers-toolchain-0.1.0-x86_64-linux.tar.gz"
+archive_sha256 = "d28e42d7b5ee20bbd07a1f1837a58adc1adf622453949b1fe6e70530ab176e4b"
+
